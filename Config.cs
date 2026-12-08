@@ -16,4 +16,5 @@ public class Config
 + public int Exp = 20;
 
 14
++ public int power = 10;
 }
